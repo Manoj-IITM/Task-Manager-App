@@ -1,0 +1,35 @@
+
+/* White Theme */
+:root {
+    --leftBarPrimaryColor: rgb(29, 40, 53);
+;
+    --leftBarTextColor: #F1F1F5;
+}
+
+
+.left-bar {
+    display:flex;
+    flex-direction: column;
+    width:20vw;
+    height:100vh;
+    background: linear-gradient(to right , var(--leftBarPrimaryColor) , rgb(49, 68, 92) );
+
+}
+
+
+.app-title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height : 10vh;
+    background: linear-gradient(to right , rgb(45, 59, 78,1) , rgb(66, 86, 114));
+    color: var(--leftBarTextColor);
+    border-bottom: 2px solid;
+    border-image: linear-gradient(to right, rgb(45, 59, 78,1) , rgb(66, 86, 114)) 1;
+}
+
+.app-title h1 {
+    font-size: 30px;
+    font-weight: 600;
+}

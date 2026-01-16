@@ -1,0 +1,18 @@
+.homepage {
+    display:flex;
+    flex-direction: row;
+}
+
+
+.main-page {
+    display:flex;
+    flex:1;
+    justify-content: center;
+    height: 100vh;
+    
+}
+
+
+.lower-section {
+    height: 90vh;
+}

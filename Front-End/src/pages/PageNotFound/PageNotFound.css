@@ -1,0 +1,27 @@
+.main-page {
+    display:flex;
+    flex-direction: column;
+    flex:1;
+    justify-content: center;
+    
+}
+
+
+.lower-section {
+    height:90vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.page-not-found-container {
+    height: 300px;
+    width: 400px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    background-color: rgb(12, 12, 12,.2);
+
+}   

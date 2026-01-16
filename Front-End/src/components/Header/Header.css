@@ -1,0 +1,65 @@
+/* White Theme */
+:root {
+  /* Backgrounds */
+  --mainPageHeader: rgb(245, 246, 248);         /* Light gray background */
+  --bg-sidebar: rgb(230, 233, 238);      /* Sidebar background */
+  --bg-task-card: rgb(255, 255, 255);    /* White task detail card */
+
+  /* Text */
+  --text-primary: rgb(33, 37, 41);       /* Dark gray for main text */
+  --text-secondary: rgb(108, 117, 125);  /* Muted gray for descriptions */
+  --text-accent: rgb(0, 123, 255);       /* Blue for links or highlights */
+
+  /* Status & Icons */
+  --priority-high: rgb(220, 53, 69);     /* Red heart icon for high priority */
+  --project-work: rgb(32, 201, 151);     /* Teal briefcase icon */
+  --checkmark-complete: rgb(40, 167, 69);/* Green for completed tasks */
+
+  /* Buttons */
+  --btn-primary: rgb(0, 123, 255);       /* Blue button */
+  --btn-secondary: rgb(108, 117, 125);   /* Gray button */
+
+  /* Borders & Dividers */
+  --border-light: rgb(222, 226, 230);    /* Light border lines */
+}
+
+.header-container {
+    display:flex;
+    justify-content: space-between;
+    width:80vw;
+    height:10vh;
+    background-color: var(--mainPageHeader);
+    border-bottom: 1px solid rgb(128, 128, 128,.6);
+}
+
+.left-side {
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+
+}
+
+.right-side {
+    display:flex;
+    justify-content: center;
+    align-items: center;    
+    padding: 20px;
+}
+
+.right-side .logout-button {
+    padding: 10px 15px 10px 15px;
+    font-size: medium;
+    font-weight: 600;
+    background-color: white;
+    border: 1px solid rgb(128, 128, 128,.6);
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    transition: transform  0.3s ease;
+    cursor: pointer;
+}
+
+.right-side .logout-button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px rgba(49, 80, 138, 0.6);
+}
